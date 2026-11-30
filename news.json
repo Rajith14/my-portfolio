@@ -1,6 +1,6 @@
 {
   "schema": "news_v2",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "notes": {
     "YESBANK": {
       "items": [
@@ -592,6 +592,12 @@
           "date": "11 Nov 25",
           "text": "Singapore's Wilmar to buy 13% stake in India's AWL Agri for $529 million",
           "url": "https://sg.finance.yahoo.com/news/singapores-wilmar-buy-13-stake-151105387.html"
+        },
+        {
+          "category": "macro",
+          "date": "25 Nov 26",
+          "text": "3 Indian Consumer Staples Stocks With Pricing Power as Food Inflation Stays High",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-consumer-staples-stocks-051353945.html"
         }
       ]
     },
@@ -913,6 +919,12 @@
           "date": "11 Nov 26",
           "text": "Transrail Lighting Ltd (NSE:TRANSRAILL) (Q2 2027) Earnings Call Highlights: Record Revenue, Rs ...",
           "url": "https://finance.yahoo.com/markets/stocks/articles/transrail-lighting-ltd-nse-transraill-090130158.html"
+        },
+        {
+          "category": "guidance",
+          "date": "30 Nov 26",
+          "text": "3 Indian Growth Stocks With Earnings Growth Over 26%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-growth-stocks-earnings-121057750.html"
         }
       ],
       "total": "₹16,936Cr"
@@ -1996,6 +2008,18 @@
           "date": "16 Nov 26",
           "text": "Avalon Technologies Ltd (NSE:AVALON) (Q2 2027) Earnings Call Highlights: Revenue Jumps 37% as ...",
           "url": "https://finance.yahoo.com/markets/stocks/articles/avalon-technologies-ltd-nse-avalon-170301796.html"
+        },
+        {
+          "category": "macro",
+          "date": "27 Nov 26",
+          "text": "Avalon Technologies And 2 Other Indian Growth Stocks To Watch",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/avalon-technologies-2-other-indian-211526484.html"
+        },
+        {
+          "category": "guidance",
+          "date": "23 Nov 26",
+          "text": "3 Indian Growth Stocks With At Least 29% Earnings Growth",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-growth-stocks-least-150917192.html"
         }
       ]
     },
@@ -2052,6 +2076,12 @@
           "date": "16 Feb 26",
           "text": "Astra Microwave Products Ltd (BOM:532493) Q3 2026 Earnings Call Highlights: Record Performance ...",
           "url": "https://finance.yahoo.com/news/astra-microwave-products-ltd-bom-010134681.html"
+        },
+        {
+          "category": "macro",
+          "date": "28 Nov 26",
+          "text": "Astra Microwave Products And 2 More Indian Founder Backed Stocks To Watch",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/astra-microwave-products-2-more-010936057.html"
         }
       ]
     },
