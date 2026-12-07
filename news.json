@@ -1,6 +1,6 @@
 {
   "schema": "news_v2",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "notes": {
     "YESBANK": {
       "items": [
@@ -321,6 +321,18 @@
           "date": "17 Nov 26",
           "text": "Reliance Bets $1.6 Billion on India's Biogas Boom",
           "url": "https://finance.yahoo.com/energy/articles/reliance-bets-1-6-billion-163000116.html"
+        },
+        {
+          "category": "macro",
+          "date": "04 Dec 26",
+          "text": "Accenture and India’s Jio to set up $480m enterprise autonomy venture",
+          "url": "https://www.investmentmonitor.ai/news/accenture-jio-480m-enterprise-autonomy-venture/"
+        },
+        {
+          "category": "macro",
+          "date": "02 Dec 26",
+          "text": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ambani-jio-takes-aim-u-130150383.html"
         }
       ]
     },
@@ -839,6 +851,12 @@
           "date": "23 Sep 26",
           "text": "Tanla Platforms And 2 Indian AI Stocks To Watch",
           "url": "https://finance.yahoo.com/technology/ai/articles/tanla-platforms-2-indian-ai-071331500.html"
+        },
+        {
+          "category": "macro",
+          "date": "01 Dec 26",
+          "text": "Sudeep Pharma Heads These 3 Indian Founder Run Stocks To Watch",
+          "url": "https://finance.yahoo.com/technology/ai/articles/sudeep-pharma-heads-3-indian-101100780.html"
         }
       ]
     },
@@ -2060,6 +2078,18 @@
           "date": "06 Nov 26",
           "text": "SAMHI Hotels Ltd (NSE:SAMHI) (Q2 2027) Earnings Call Highlights: Strong RevPAR Growth and ...",
           "url": "https://finance.yahoo.com/markets/stocks/articles/samhi-hotels-ltd-nse-samhi-051728907.html"
+        },
+        {
+          "category": "macro",
+          "date": "02 Dec 26",
+          "text": "Marriott International (MAR) Enters India Outdoor Stays With A New Collection",
+          "url": "https://finance.yahoo.com/real-estate/articles/marriott-international-mar-enters-india-201027288.html"
+        },
+        {
+          "category": "macro",
+          "date": "01 Dec 26",
+          "text": "Marriott and SAMHI Hotels partner for Outdoor Collection’s APAC debut",
+          "url": "https://www.hotelmanagement-network.com/news/marriott-samhi-hotels-apac-outdoor-collection/"
         }
       ]
     },
@@ -2082,6 +2112,12 @@
           "date": "28 Nov 26",
           "text": "Astra Microwave Products And 2 More Indian Founder Backed Stocks To Watch",
           "url": "https://finance.yahoo.com/markets/stocks/articles/astra-microwave-products-2-more-010936057.html"
+        },
+        {
+          "category": "macro",
+          "date": "01 Dec 26",
+          "text": "The Bet Behind Astra Microwave Products' 86% Run",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bet-behind-astra-microwave-products-042023930.html"
         }
       ]
     },
