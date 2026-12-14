@@ -1,6 +1,6 @@
 {
   "schema": "news_v2",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-14",
   "notes": {
     "YESBANK": {
       "items": [
@@ -333,6 +333,24 @@
           "date": "02 Dec 26",
           "text": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
           "url": "https://finance.yahoo.com/technology/ai/articles/ambani-jio-takes-aim-u-130150383.html"
+        },
+        {
+          "category": "macro",
+          "date": "14 Dec 26",
+          "text": "Reliance to pay India $1.8bn in KG-D6 gas dispute",
+          "url": "http://www.intellinews.com/reliance-to-pay-india-1-8bn-in-kg-d6-gas-dispute/"
+        },
+        {
+          "category": "macro",
+          "date": "11 Dec 26",
+          "text": "Reliance settles KG-D6 gas migration dispute for $1.8bn",
+          "url": "https://www.offshore-technology.com/news/reliance-kg-d6-migration-dispute/"
+        },
+        {
+          "category": "macro",
+          "date": "11 Dec 26",
+          "text": "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute",
+          "url": "https://finance.yahoo.com/energy/articles/reliance-pay-1-8-billion-113000499.html"
         }
       ]
     },
@@ -1030,6 +1048,12 @@
           "date": "19 Nov 26",
           "text": "Our Pick Of The Best Indian Growth Stocks In November 2026",
           "url": "https://finance.yahoo.com/markets/stocks/articles/pick-best-indian-growth-stocks-171735249.html"
+        },
+        {
+          "category": "guidance",
+          "date": "09 Dec 26",
+          "text": "3 Indian Growth Stocks With Earnings Growth Over 21%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-growth-stocks-earnings-231930302.html"
         }
       ]
     },
@@ -2038,6 +2062,12 @@
           "date": "23 Nov 26",
           "text": "3 Indian Growth Stocks With At Least 29% Earnings Growth",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-growth-stocks-least-150917192.html"
+        },
+        {
+          "category": "macro",
+          "date": "11 Dec 26",
+          "text": "3 AI Infrastructure Stocks Riding Asia Pacific Manufacturing Upgrades",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-ai-infrastructure-stocks-riding-201752183.html"
         }
       ]
     },
