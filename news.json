@@ -1,6 +1,6 @@
 {
   "schema": "news_v2",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-21",
   "notes": {
     "YESBANK": {
       "items": [
@@ -351,6 +351,24 @@
           "date": "11 Dec 26",
           "text": "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute",
           "url": "https://finance.yahoo.com/energy/articles/reliance-pay-1-8-billion-113000499.html"
+        },
+        {
+          "category": "macro",
+          "date": "17 Dec 26",
+          "text": "Reliance joins ONGC and Repsol in deal to boost Venezuelan oil output",
+          "url": "https://www.offshore-technology.com/news/reliance-ongc-repsol-venezuelan-oil/"
+        },
+        {
+          "category": "macro",
+          "date": "17 Dec 26",
+          "text": "Reliance Joins Repsol in Deal to Boost Venezuelan Oil Output 30-Fold",
+          "url": "https://finance.yahoo.com/energy/articles/reliance-joins-repsol-deal-boost-062500163.html"
+        },
+        {
+          "category": "macro",
+          "date": "15 Dec 26",
+          "text": "Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak",
+          "url": "https://finance.yahoo.com/energy/articles/reliance-industries-stock-2-oil-051140255.html"
         }
       ]
     },
@@ -445,6 +463,24 @@
           "date": "04 Aug 26",
           "text": "Jio-BlackRock enters India's ETF market with Nifty 50 fund",
           "url": "https://sg.finance.yahoo.com/news/jio-blackrock-enters-indias-etf-073147600.html"
+        },
+        {
+          "category": "macro",
+          "date": "16 Dec 26",
+          "text": "Bank of America Gets Nod for $1.9B Jio Credit Deal: What's Next?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-gets-nod-1-123600335.html"
+        },
+        {
+          "category": "macro",
+          "date": "16 Dec 26",
+          "text": "CCI approves Bank of America Group’s planned investment in Jio Credit",
+          "url": "https://www.retailbankerinternational.com/news/cci-bank-of-america-group-jio-credit/"
+        },
+        {
+          "category": "macro",
+          "date": "15 Dec 26",
+          "text": "Bank of America Stocks Move Lower While India Clears Jio Credit Stake",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-stocks-move-lower-185053851.html"
         }
       ]
     },
@@ -1512,6 +1548,18 @@
           "date": "16 Nov 26",
           "text": "IDBI unions seek apex bank review of proposed Fairfax control transfer",
           "url": "https://www.retailbankerinternational.com/news/idbi-unions-seek-review/"
+        },
+        {
+          "category": "macro",
+          "date": "18 Dec 26",
+          "text": "Fairfax Financial Holdings (TSX:FFH) Stock Looks Fairly Valued After IDBI Bank Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/fairfax-financial-holdings-tsx-ffh-021602307.html"
+        },
+        {
+          "category": "macro",
+          "date": "15 Dec 26",
+          "text": "This billionaire grew up middle-class in India, and left the country with $8 to his name—now, he’s buying one of its biggest banks for $5.6 billion",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-grew-middle-class-india-161836376.html"
         }
       ]
     },
@@ -1758,6 +1806,12 @@
           "date": "24 Jul 26",
           "text": "India's SBI Life posts higher quarterly profit, expects margins to improve",
           "url": "https://sg.finance.yahoo.com/news/indias-sbi-life-posts-quarterly-092416584.html"
+        },
+        {
+          "category": "macro",
+          "date": "16 Dec 26",
+          "text": "SBI Life partners with Muthoot MCred to expand insurance access",
+          "url": "https://www.lifeinsuranceinternational.com/news/sbi-life-partners-with-muthoot-mcred-to-expand-insurance-access/"
         }
       ]
     },
@@ -2068,6 +2122,12 @@
           "date": "11 Dec 26",
           "text": "3 AI Infrastructure Stocks Riding Asia Pacific Manufacturing Upgrades",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-ai-infrastructure-stocks-riding-201752183.html"
+        },
+        {
+          "category": "macro",
+          "date": "20 Dec 26",
+          "text": "Indian Export Stocks Gaining From New Trade Deals Investors Should Watch",
+          "url": "https://finance.yahoo.com/economy/policy/articles/indian-export-stocks-gaining-trade-110939916.html"
         }
       ]
     },
@@ -2374,6 +2434,16 @@
           "date": "29 Oct 26",
           "text": "3 Defense Stocks to Watch After India’s 2.12 Trillion Rupee Military Upgrade",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-watch-india-010918691.html"
+        }
+      ]
+    },
+    "TRIDENT": {
+      "items": [
+        {
+          "category": "macro",
+          "date": "16 Dec 26",
+          "text": "Indian Textile Stocks Facing New US Trade Rules Worth Watching",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/indian-textile-stocks-facing-us-070953786.html"
         }
       ]
     }
