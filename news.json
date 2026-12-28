@@ -1,6 +1,6 @@
 {
   "schema": "news_v2",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "notes": {
     "YESBANK": {
       "items": [
@@ -57,6 +57,18 @@
           "date": "25 Aug 26",
           "text": "India's Yes Bank, two other peers withdraw dollar debt plan, bankers say",
           "url": "https://sg.finance.yahoo.com/news/indias-yes-bank-two-other-093110510.html"
+        },
+        {
+          "category": "macro",
+          "date": "28 Dec 26",
+          "text": "SMFG plans $8.1bn acquisition of Yes Bank – report",
+          "url": "https://www.retailbankerinternational.com/news/smfg-plans-8-1bn-yes-bank-acquisition/"
+        },
+        {
+          "category": "macro",
+          "date": "28 Dec 26",
+          "text": "Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/japan-smfg-acquire-india-yes-004816382.html"
         }
       ]
     },
@@ -369,6 +381,12 @@
           "date": "15 Dec 26",
           "text": "Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak",
           "url": "https://finance.yahoo.com/energy/articles/reliance-industries-stock-2-oil-051140255.html"
+        },
+        {
+          "category": "macro",
+          "date": "18 Dec 26",
+          "text": "Repsol, Reliance, ONGC Target 210,000 Bpd at Venezuela's Carabobo",
+          "url": "https://finance.yahoo.com/energy/articles/repsol-reliance-ongc-target-210-171130146.html"
         }
       ]
     },
@@ -1986,6 +2004,12 @@
           "date": "09 Dec 25",
           "text": "India's federal investigator files new cases against Reliance Home Finance, Reliance Commercial",
           "url": "https://sg.finance.yahoo.com/news/indias-federal-investigator-files-cases-113525242.html"
+        },
+        {
+          "category": "macro",
+          "date": "28 Dec 26",
+          "text": "India's banks turn to the bond market as deposits drain away - IntelliNews Lambda",
+          "url": "http://www.intellinews.com/indias-banks-turn-to-the-bond-market-as-deposits-drain-away-intellinews-lambda/"
         }
       ]
     },
